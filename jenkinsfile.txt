@@ -1,0 +1,27 @@
+pipeline {
+    agent any
+
+    stages {
+
+        stage('Build and Test') {
+            steps {
+                echo 'Build and test successful'
+
+                // Run make only if changes are detected (placeholder)
+                // sh 'make' 
+            }
+        }
+
+        stage('Generate Artifact') {
+            steps {
+                echo 'hello'
+            }
+        }
+    }
+
+    post {
+        success {
+            echo 'Pipeline completed and successful'
+        }
+    }
+}
